@@ -1,6 +1,6 @@
 # Welcome to AIMMM.org: A Place to Explore Knowledge, Ideas and Helpful Information
 
-The internet gives us access to an enormous amount of information. We can learn about a new technology, understand a business concept, explore a destination or find ideas for improving everyday routines in just a few moments. Yet finding information that is clear, organized and genuinely useful can still take time. AIMMM.org aims to make that experience easier by bringing a variety of topics together in one reader-friendly online destination.
+The internet gives us access to an enormous amount of information. We can learn about a new technology, understand a business concept, explore a destination or find ideas for improving everyday routines in just a few moments. Yet finding information that is clear, organized and genuinely useful can still take time. [AIMMM.org](https://www.aimmm.org/) aims to make that experience easier by bringing a variety of topics together in one reader-friendly online destination.
 
 AIMMM.org is an information and digital publishing platform focused on sharing articles, introductory guides and general-interest insights. Its subject areas are broad because curiosity does not fit into one category. Readers may arrive looking for a business explanation and stay to explore technology, education, finance, lifestyle, travel or real estate. The goal is to make each visit a useful opportunity to discover something worth learning.
 
